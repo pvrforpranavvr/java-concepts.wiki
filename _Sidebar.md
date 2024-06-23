@@ -1,4 +1,5 @@
 - Java Concepts
-    - [Functional Interface](https://github.com/pvrforpranavvr/java-concepts/wiki/Functional-Interface)
+    - [Functional Interface](/pvrforpranavvr/java-concepts/wiki/Functional-Interface)
+    - [Marker Interface](/pvrforpranavvr/java-concepts/wiki/Marker-Interface)
 - Java 8 Features 
-    - [Lamda Expression](https://github.com/pvrforpranavvr/java-concepts/wiki/Lamda-Expression)
+    - [Lamda Expression](/pvrforpranavvr/java-concepts/wiki/Lamda-Expression)
