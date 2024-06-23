@@ -1,2 +1,11 @@
+- Java Concepts
+    - [Functional Interface](/pvrforpranavvr/java-concepts/wiki/Functional-Interface)
+    - [Marker Interface](/pvrforpranavvr/java-concepts/wiki/Marker-Interface)
+- Multithreading
+    - [Inter thread communication](/pvrforpranavvr/java-concepts/wiki/Inter-thread-communication)
+    - [Mutex](/pvrforpranavvr/java-concepts/wiki/Mutex)
+    - [Race condition](/pvrforpranavvr/java-concepts/wiki/Race-Condition)
+    - [Synchronization](/pvrforpranavvr/java-concepts/wiki/Synchronization)
+    - [Thread terminologies](/pvrforpranavvr/java-concepts/wiki/Thread-terminologies)
 - Java 8 Features 
-    - [Lamda Expression](https://github.com/pvrforpranavvr/java-concepts/wiki/Lamda-Expression)
+    - [Lamda Expression](/pvrforpranavvr/java-concepts/wiki/Lamda-Expression)
