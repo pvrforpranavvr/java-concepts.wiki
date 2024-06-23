@@ -1,8 +1,3 @@
----
-title: "Functional Interface"
-date: 2021-03-04T15:16:12+05:30
-draft: true
----
 
 A functional interface in Java is an interface that contains only a single abstract (unimplemented) method. A functional interface can contain default and static methods.
 
