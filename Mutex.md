@@ -3,6 +3,7 @@ Mutex is the simplest type of synchronizer.Also known as Mutual Exclusion.
 ## Where to use
 
 * To avoid race condition
+* They are often used for mutual exclusion, where only one thread can access a resource at a time.
 
 ## How to implment mutex
 
