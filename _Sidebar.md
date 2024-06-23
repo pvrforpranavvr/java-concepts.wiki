@@ -1,2 +1,2 @@
 - Java 8 Features 
-    - [Lamda Expression](/)
+    - [Lamda Expression](https://github.com/pvrforpranavvr/java-concepts/wiki/Lamda-Expression)
